@@ -20,7 +20,7 @@
   "LoadSync": false,
   "CanUnloadAsync": false,
   "LoadPriority": 0,
-  "IconUrl": "https://raw.githubusercontent.com/StarOracleyeah/gugugu/main/Images/icon.png",
+  "IconUrl": "https://fastly.jsdelivr.net/gh/StarOracleyeah/gugugu@main/Images/icon.png",
   "Punchline": "挖宝",
   "AcceptsFeedback": true,
   "DownloadLinkInstall": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
