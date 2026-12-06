@@ -1,0 +1,30 @@
+{
+  "Author": "SeekSheep",
+  "Name": "SeekSheep",
+  "InternalName": "SeekSheep",
+  "AssemblyVersion": "0.1.0.0",
+  "TestingAssemblyVersion": "0.1.0.0",
+  "Description": "挖宝助手：自动解读藏宝图、寻路挖掘、开箱、进洞与轮次循环。",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/StarOracleyeah/gugugu",
+  "Tags": [
+    "treasure",
+    "挖宝",
+    "寻宝"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/StarOracleyeah/gugugu/main/Images/icon.png",
+  "Punchline": "挖宝",
+  "AcceptsFeedback": true,
+  "DownloadLinkInstall": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
+  "DownloadLinkTesting": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
+  "Changelog": "首个公开版本"
+}
