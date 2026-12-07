@@ -3,8 +3,8 @@
     "Author": "SeekSheep",
     "Name": "SeekSheep",
     "InternalName": "SeekSheep",
-    "AssemblyVersion": "0.1.3.0",
-    "TestingAssemblyVersion": "0.1.3.0",
+    "AssemblyVersion": "0.1.4.0",
+    "TestingAssemblyVersion": "0.1.4.0",
     "Description": "挖宝助手：自动解读藏宝图、寻路挖掘、开箱、进洞与轮次循环。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/StarOracleyeah/gugugu",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
-    "Changelog": "修复：开门动画期间不再发移动指令；穿门改为走满12秒且确认有位移才换层；换层清空聊天信号与宝箱缓存；禁止对已消失/不可交互的宝箱虚空交互",
+    "Changelog": "新增：最终区（下底）完整流程 —— 识别「突破最终区」与「打开宝箱获得财宝」任务情报；BOSS 打完按「最终区的封锁解除了」停止攻击并转去开箱；开箱后走退出点退本；修最终层开箱被阶段守卫挡住的问题",
     "IsHide": false,
     "IsTestingExclusive": false
   }
