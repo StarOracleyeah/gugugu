@@ -3,8 +3,8 @@
     "Author": "SeekSheep",
     "Name": "SeekSheep",
     "InternalName": "SeekSheep",
-    "AssemblyVersion": "0.1.1.0",
-    "TestingAssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.2.0",
+    "TestingAssemblyVersion": "0.1.2.0",
     "Description": "挖宝助手：自动解读藏宝图、寻路挖掘、开箱、进洞与轮次循环。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/StarOracleyeah/gugugu",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/StarOracleyeah/gugugu/releases/latest/download/latest.zip",
-    "Changelog": "修复连续挖宝时第二张图不自动解读的问题",
+    "Changelog": "修复洞内下底开箱后无法自动与退出点交互退本（卡在\"接近敌人\"）",
     "IsHide": false,
     "IsTestingExclusive": false
   }
